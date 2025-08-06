@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "babylon-db2a9",
+    "test": "babylon-db2a9"
+  },
+  "targets": {},
+  "etags": {}
+}
